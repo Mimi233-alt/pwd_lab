@@ -1,0 +1,16 @@
+id,profile,sha256_found,sha256_attempts,sha256_time,salted_found,salted_attempts,salted_time
+1,Faible,True,37,9.5e-05,True,37,5.6e-05
+2,Faible,True,38,5.5e-05,True,38,5.5e-05
+3,Faible,True,39,5.4e-05,True,39,5.6e-05
+4,Faible,True,27,4.8e-05,True,27,3.9e-05
+5,Faible,True,40,5.5e-05,True,40,5.7e-05
+6,Moyen,True,41,5.8e-05,True,41,5.8e-05
+7,Moyen,True,42,5.8e-05,True,42,6.2e-05
+8,Moyen,True,43,5.9e-05,True,43,6.1e-05
+9,Moyen,True,44,6.2e-05,True,44,6.3e-05
+10,Moyen,True,45,6.2e-05,True,45,6.6e-05
+11,Fort,False,45,6.2e-05,False,45,6.6e-05
+12,Fort,False,45,6.4e-05,False,45,7.9e-05
+13,Fort,False,45,0.000121,False,45,5.9e-05
+14,Fort,False,45,6.1e-05,False,45,6.3e-05
+15,Fort,False,45,5.7e-05,False,45,6.1e-05

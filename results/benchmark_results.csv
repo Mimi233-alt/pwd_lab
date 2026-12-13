@@ -1,0 +1,5 @@
+algorithm,avg_creation_ms,avg_verification_ms,hashes_per_second
+SHA-256,0.008,0.005,132742.99
+SHA-256 + Salt,0.007,0.005,149850.0
+bcrypt,301.486,295.419,3.32
+Argon2id,37.663,39.603,26.55

@@ -1,0 +1,8 @@
+hash_type,charset,length,space_size,cracked,password_found,attempts,time_s,attempts_per_sec,coverage_percent
+sha256_nosalt,digits,4,10000,True,7294,7295,0.0105,693401.5,72.95
+sha256_salted,digits,4,10000,True,7294,7295,0.0129,565258.5,72.95
+sha256_nosalt,lowercase,4,456976,True,qrst,293196,0.4731,619775.6,64.16
+bcrypt,digits,4,10000,False,,906,15.0127,60.3,9.06
+bcrypt,lowercase,4,456976,False,,915,15.0109,61.0,0.2002
+argon2,digits,4,10000,False,,1096,15.0039,73.0,10.96
+argon2,lowercase,4,456976,False,,1092,15.0108,72.7,0.239

@@ -1,0 +1,5 @@
+Algorithme,Taux récup. faible (%),Taux récup. moyen (%),Taux récup. fort (%),Essais/s (dictionnaire),Essais/s (brute force)
+sha256_nosalt,100.0,0.0,0.0,636401.6,656588.6
+sha256_salted,100.0,0.0,0.0,627966.7,565258.5
+bcrypt,100.0,0.0,0.0,58.4,60.6
+argon2,100.0,0.0,0.0,70.0,72.8
